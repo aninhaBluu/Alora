@@ -13,6 +13,7 @@
     "payload": "NODE_OPTIONS=--no-deprecation payload"
   },
   "dependencies": {
+    "@payloadcms/db-postgres": "4.0.0-beta.4",
     "@payloadcms/figma": "1.0.0-beta.1",
     "@payloadcms/next": "4.0.0-beta.4",
     "@payloadcms/plugin-cloud-storage": "4.0.0-beta.4",
@@ -24,7 +25,7 @@
     "html-react-parser": "^5.2.10",
     "lucide-react": "^1.68.0",
     "monaco-editor": "0.55.1",
-    "next": "16.4.2",
+    "next": "16.5.1",
     "payload": "4.0.0-beta.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
